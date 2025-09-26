@@ -9,7 +9,9 @@ import dump from 'pear-dump'
 ```
 
 ```js
-function status (info) { console.log(info) }
+function status(info) {
+  console.log(info)
+}
 const link = 'pear://....'
 const stream = dump(link, opts)
 stream.on('data', status)
